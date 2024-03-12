@@ -12,7 +12,7 @@
 ## Contact
 
 - Email: sa.shukla090@gmail.com
-- LinkedIn: [LinkedIn Profile]([https://www.linkedin.com/in/yourprofile/](https://www.linkedin.com/in/shivam-shukla-0a50ab1a2/))
+- LinkedIn: ([https://www.linkedin.com/in/shivam-shukla-0a50ab1a2/])
 
 
 
